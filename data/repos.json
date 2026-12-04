@@ -5,9 +5,9 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/289669198?v=4",
     "description": "这里是Monica Pass的组织",
     "html_url": "https://github.com/Monica-Pass",
-    "public_repos": 10,
+    "public_repos": 11,
     "followers": 26,
-    "total_stars": 1397
+    "total_stars": 1399
   },
   "repos": [
     {
@@ -16,11 +16,11 @@
       "description": " Monica Pass，Password Management, 2FA Generator",
       "html_url": "https://github.com/Monica-Pass/Monica",
       "language": "Kotlin",
-      "stargazers_count": 1300,
-      "forks_count": 73,
+      "stargazers_count": 1303,
+      "forks_count": 74,
       "open_issues_count": 21,
-      "updated_at": "2026-12-03T04:47:41Z",
-      "pushed_at": "2026-12-03T13:36:10Z",
+      "updated_at": "2026-12-04T05:25:29Z",
+      "pushed_at": "2026-12-04T07:59:29Z",
       "license": "GPL-3.0",
       "topics": [
         "android",
@@ -60,7 +60,7 @@
       "forks_count": 4,
       "open_issues_count": 2,
       "updated_at": "2026-12-03T12:20:14Z",
-      "pushed_at": "2026-12-03T12:41:48Z",
+      "pushed_at": "2026-12-04T08:30:28Z",
       "license": "GPL-3.0",
       "topics": []
     },
@@ -74,7 +74,7 @@
       "forks_count": 0,
       "open_issues_count": 2,
       "updated_at": "2026-11-30T14:06:04Z",
-      "pushed_at": "2026-12-03T13:36:24Z",
+      "pushed_at": "2026-12-04T07:59:37Z",
       "license": "NOASSERTION",
       "topics": []
     },
@@ -93,19 +93,19 @@
       "topics": []
     },
     {
-      "name": "MonicaDocs",
-      "full_name": "Monica-Pass/MonicaDocs",
-      "description": "Monica DocsWebsite Repoistory",
-      "html_url": "https://github.com/Monica-Pass/MonicaDocs",
-      "language": "Vue",
-      "stargazers_count": 1,
-      "forks_count": 1,
+      "name": "Monica-for-Wear",
+      "full_name": "Monica-Pass/Monica-for-Wear",
+      "description": null,
+      "html_url": "https://github.com/Monica-Pass/Monica-for-Wear",
+      "language": "Kotlin",
+      "stargazers_count": 0,
+      "forks_count": 0,
       "open_issues_count": 0,
-      "updated_at": "2026-11-12T16:34:49Z",
-      "pushed_at": "2026-12-03T08:31:40Z",
-      "license": "GPL-3.0",
+      "updated_at": "2026-12-04T03:20:11Z",
+      "pushed_at": "2026-12-04T04:25:25Z",
+      "license": "NOASSERTION",
       "topics": []
     }
   ],
-  "updated_at": "2026-12-03T13:53:17.142Z"
+  "updated_at": "2026-12-04T08:38:25.826Z"
 }
