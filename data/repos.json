@@ -7,7 +7,7 @@
     "html_url": "https://github.com/Monica-Pass",
     "public_repos": 11,
     "followers": 26,
-    "total_stars": 1392
+    "total_stars": 1408
   },
   "repos": [
     {
@@ -19,8 +19,8 @@
       "stargazers_count": 1320,
       "forks_count": 78,
       "open_issues_count": 18,
-      "updated_at": "2026-12-06T12:05:29Z",
-      "pushed_at": "2026-12-06T12:38:51Z",
+      "updated_at": "2026-12-06T19:56:40Z",
+      "pushed_at": "2026-12-06T17:28:17Z",
       "license": "GPL-3.0",
       "topics": [
         "android",
@@ -65,17 +65,17 @@
       "topics": []
     },
     {
-      "name": "Monica-for-iOS",
-      "full_name": "Monica-Pass/Monica-for-iOS",
-      "description": "Monica iOS 客户端",
-      "html_url": "https://github.com/Monica-Pass/Monica-for-iOS",
-      "language": "Swift",
-      "stargazers_count": 9,
+      "name": "Monica-Fdroid",
+      "full_name": "Monica-Pass/Monica-Fdroid",
+      "description": null,
+      "html_url": "https://github.com/Monica-Pass/Monica-Fdroid",
+      "language": "Kotlin",
+      "stargazers_count": 25,
       "forks_count": 0,
-      "open_issues_count": 0,
-      "updated_at": "2026-12-01T17:26:41Z",
-      "pushed_at": "2026-11-22T06:47:30Z",
-      "license": "GPL-3.0",
+      "open_issues_count": 2,
+      "updated_at": "2026-12-06T19:56:26Z",
+      "pushed_at": "2026-12-06T17:28:17Z",
+      "license": "NOASSERTION",
       "topics": []
     },
     {
@@ -107,5 +107,5 @@
       "topics": []
     }
   ],
-  "updated_at": "2026-12-06T13:58:59.476Z"
+  "updated_at": "2026-12-06T21:55:02.736Z"
 }
