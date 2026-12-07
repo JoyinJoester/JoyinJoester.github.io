@@ -7,7 +7,7 @@
     "html_url": "https://github.com/Monica-Pass",
     "public_repos": 11,
     "followers": 26,
-    "total_stars": 1408
+    "total_stars": 1389
   },
   "repos": [
     {
@@ -37,29 +37,15 @@
       ]
     },
     {
-      "name": "Monica-by-Avalonia",
-      "full_name": "Monica-Pass/Monica-by-Avalonia",
-      "description": null,
-      "html_url": "https://github.com/Monica-Pass/Monica-by-Avalonia",
-      "language": "C#",
-      "stargazers_count": 32,
-      "forks_count": 5,
-      "open_issues_count": 16,
-      "updated_at": "2026-12-05T17:39:41Z",
-      "pushed_at": "2026-11-08T19:03:56Z",
-      "license": "GPL-3.0",
-      "topics": []
-    },
-    {
       "name": "Monica-for-Extension",
       "full_name": "Monica-Pass/Monica-for-Extension",
       "description": "Monica for Extension",
       "html_url": "https://github.com/Monica-Pass/Monica-for-Extension",
       "language": "TypeScript",
-      "stargazers_count": 29,
+      "stargazers_count": 30,
       "forks_count": 4,
       "open_issues_count": 2,
-      "updated_at": "2026-12-05T17:39:43Z",
+      "updated_at": "2026-12-07T00:29:35Z",
       "pushed_at": "2026-12-05T17:19:17Z",
       "license": "GPL-3.0",
       "topics": []
@@ -79,17 +65,31 @@
       "topics": []
     },
     {
-      "name": "Monica-cli",
-      "full_name": "Monica-Pass/Monica-cli",
-      "description": null,
-      "html_url": "https://github.com/Monica-Pass/Monica-cli",
-      "language": "Rust",
-      "stargazers_count": 2,
+      "name": "Monica-for-iOS",
+      "full_name": "Monica-Pass/Monica-for-iOS",
+      "description": "Monica iOS 客户端",
+      "html_url": "https://github.com/Monica-Pass/Monica-for-iOS",
+      "language": "Swift",
+      "stargazers_count": 10,
       "forks_count": 0,
-      "open_issues_count": 1,
-      "updated_at": "2026-12-06T13:53:38Z",
-      "pushed_at": "2026-12-02T05:17:44Z",
+      "open_issues_count": 0,
+      "updated_at": "2026-12-07T00:29:51Z",
+      "pushed_at": "2026-11-22T06:47:30Z",
       "license": "GPL-3.0",
+      "topics": []
+    },
+    {
+      "name": "Mdbx",
+      "full_name": "Monica-Pass/Mdbx",
+      "description": "Monica-Database-eXtended",
+      "html_url": "https://github.com/Monica-Pass/Mdbx",
+      "language": "Rust",
+      "stargazers_count": 3,
+      "forks_count": 1,
+      "open_issues_count": 0,
+      "updated_at": "2026-12-07T00:29:56Z",
+      "pushed_at": "2026-10-06T09:23:33Z",
+      "license": "MIT",
       "topics": []
     },
     {
@@ -98,14 +98,14 @@
       "description": null,
       "html_url": "https://github.com/Monica-Pass/Monica-for-Wear",
       "language": "Kotlin",
-      "stargazers_count": 0,
+      "stargazers_count": 1,
       "forks_count": 0,
       "open_issues_count": 0,
-      "updated_at": "2026-12-04T03:20:11Z",
+      "updated_at": "2026-12-07T00:29:43Z",
       "pushed_at": "2026-12-04T04:25:25Z",
       "license": "NOASSERTION",
       "topics": []
     }
   ],
-  "updated_at": "2026-12-06T21:55:02.736Z"
+  "updated_at": "2026-12-07T03:33:22.040Z"
 }
