@@ -7,7 +7,7 @@
     "html_url": "https://github.com/Monica-Pass",
     "public_repos": 11,
     "followers": 26,
-    "total_stars": 1389
+    "total_stars": 1398
   },
   "repos": [
     {
@@ -16,11 +16,11 @@
       "description": " Monica Pass，Password Management, 2FA Generator",
       "html_url": "https://github.com/Monica-Pass/Monica",
       "language": "Kotlin",
-      "stargazers_count": 1320,
+      "stargazers_count": 1321,
       "forks_count": 78,
       "open_issues_count": 18,
-      "updated_at": "2026-12-06T19:56:40Z",
-      "pushed_at": "2026-12-06T17:28:17Z",
+      "updated_at": "2026-12-07T13:50:08Z",
+      "pushed_at": "2026-12-07T14:14:21Z",
       "license": "GPL-3.0",
       "topics": [
         "android",
@@ -37,6 +37,20 @@
       ]
     },
     {
+      "name": "Monica-by-Avalonia",
+      "full_name": "Monica-Pass/Monica-by-Avalonia",
+      "description": null,
+      "html_url": "https://github.com/Monica-Pass/Monica-by-Avalonia",
+      "language": "C#",
+      "stargazers_count": 33,
+      "forks_count": 5,
+      "open_issues_count": 16,
+      "updated_at": "2026-12-07T04:13:50Z",
+      "pushed_at": "2026-11-08T19:03:56Z",
+      "license": "GPL-3.0",
+      "topics": []
+    },
+    {
       "name": "Monica-for-Extension",
       "full_name": "Monica-Pass/Monica-for-Extension",
       "description": "Monica for Extension",
@@ -48,20 +62,6 @@
       "updated_at": "2026-12-07T00:29:35Z",
       "pushed_at": "2026-12-05T17:19:17Z",
       "license": "GPL-3.0",
-      "topics": []
-    },
-    {
-      "name": "Monica-Fdroid",
-      "full_name": "Monica-Pass/Monica-Fdroid",
-      "description": null,
-      "html_url": "https://github.com/Monica-Pass/Monica-Fdroid",
-      "language": "Kotlin",
-      "stargazers_count": 25,
-      "forks_count": 0,
-      "open_issues_count": 2,
-      "updated_at": "2026-12-06T19:56:26Z",
-      "pushed_at": "2026-12-06T17:28:17Z",
-      "license": "NOASSERTION",
       "topics": []
     },
     {
@@ -107,5 +107,5 @@
       "topics": []
     }
   ],
-  "updated_at": "2026-12-07T03:33:22.040Z"
+  "updated_at": "2026-12-07T14:16:21.165Z"
 }
