@@ -6,8 +6,8 @@
     "description": "这里是Monica Pass的组织",
     "html_url": "https://github.com/Monica-Pass",
     "public_repos": 11,
-    "followers": 26,
-    "total_stars": 1410
+    "followers": 27,
+    "total_stars": 1454
   },
   "repos": [
     {
@@ -16,11 +16,11 @@
       "description": " Monica Pass，Password Management, 2FA Generator",
       "html_url": "https://github.com/Monica-Pass/Monica",
       "language": "Kotlin",
-      "stargazers_count": 1332,
+      "stargazers_count": 1375,
       "forks_count": 78,
       "open_issues_count": 17,
-      "updated_at": "2026-12-10T03:28:36Z",
-      "pushed_at": "2026-12-10T03:12:01Z",
+      "updated_at": "2026-12-10T19:25:13Z",
+      "pushed_at": "2026-12-10T19:13:51Z",
       "license": "GPL-3.0",
       "topics": [
         "android",
@@ -42,10 +42,10 @@
       "description": null,
       "html_url": "https://github.com/Monica-Pass/Monica-by-Avalonia",
       "language": "C#",
-      "stargazers_count": 33,
+      "stargazers_count": 34,
       "forks_count": 5,
       "open_issues_count": 16,
-      "updated_at": "2026-12-07T04:13:50Z",
+      "updated_at": "2026-12-10T14:30:38Z",
       "pushed_at": "2026-11-08T19:03:56Z",
       "license": "GPL-3.0",
       "topics": []
@@ -60,7 +60,7 @@
       "forks_count": 4,
       "open_issues_count": 2,
       "updated_at": "2026-12-09T19:13:07Z",
-      "pushed_at": "2026-12-09T13:16:01Z",
+      "pushed_at": "2026-12-10T10:40:25Z",
       "license": "GPL-3.0",
       "topics": []
     },
@@ -107,5 +107,5 @@
       "topics": []
     }
   ],
-  "updated_at": "2026-12-10T04:39:43.510Z"
+  "updated_at": "2026-12-10T20:18:38.941Z"
 }
