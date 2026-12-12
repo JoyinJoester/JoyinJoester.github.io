@@ -7,7 +7,7 @@
     "html_url": "https://github.com/Monica-Pass",
     "public_repos": 11,
     "followers": 27,
-    "total_stars": 1481
+    "total_stars": 1521
   },
   "repos": [
     {
@@ -16,11 +16,11 @@
       "description": " Monica Pass，Password Management, 2FA Generator",
       "html_url": "https://github.com/Monica-Pass/Monica",
       "language": "Kotlin",
-      "stargazers_count": 1402,
+      "stargazers_count": 1416,
       "forks_count": 79,
       "open_issues_count": 18,
-      "updated_at": "2026-12-11T09:46:01Z",
-      "pushed_at": "2026-12-11T10:22:37Z",
+      "updated_at": "2026-12-12T03:13:59Z",
+      "pushed_at": "2026-12-12T02:11:24Z",
       "license": "GPL-3.0",
       "topics": [
         "android",
@@ -56,12 +56,26 @@
       "description": "Monica for Extension",
       "html_url": "https://github.com/Monica-Pass/Monica-for-Extension",
       "language": "TypeScript",
-      "stargazers_count": 31,
+      "stargazers_count": 32,
       "forks_count": 4,
       "open_issues_count": 2,
-      "updated_at": "2026-12-09T19:13:07Z",
-      "pushed_at": "2026-12-11T10:13:50Z",
+      "updated_at": "2026-12-11T14:29:47Z",
+      "pushed_at": "2026-12-11T15:14:52Z",
       "license": "GPL-3.0",
+      "topics": []
+    },
+    {
+      "name": "Monica-Fdroid",
+      "full_name": "Monica-Pass/Monica-Fdroid",
+      "description": null,
+      "html_url": "https://github.com/Monica-Pass/Monica-Fdroid",
+      "language": "Kotlin",
+      "stargazers_count": 26,
+      "forks_count": 0,
+      "open_issues_count": 2,
+      "updated_at": "2026-12-12T02:28:46Z",
+      "pushed_at": "2026-12-12T01:46:22Z",
+      "license": "NOASSERTION",
       "topics": []
     },
     {
@@ -91,21 +105,7 @@
       "pushed_at": "2026-10-06T09:23:33Z",
       "license": "MIT",
       "topics": []
-    },
-    {
-      "name": "Monica-for-Wear",
-      "full_name": "Monica-Pass/Monica-for-Wear",
-      "description": null,
-      "html_url": "https://github.com/Monica-Pass/Monica-for-Wear",
-      "language": "Kotlin",
-      "stargazers_count": 1,
-      "forks_count": 0,
-      "open_issues_count": 0,
-      "updated_at": "2026-12-07T00:29:43Z",
-      "pushed_at": "2026-12-04T04:25:25Z",
-      "license": "NOASSERTION",
-      "topics": []
     }
   ],
-  "updated_at": "2026-12-11T10:38:50.250Z"
+  "updated_at": "2026-12-12T03:46:07.152Z"
 }
