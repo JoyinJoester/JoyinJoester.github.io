@@ -7,7 +7,7 @@
     "html_url": "https://github.com/Monica-Pass",
     "public_repos": 11,
     "followers": 29,
-    "total_stars": 1539
+    "total_stars": 1541
   },
   "repos": [
     {
@@ -16,11 +16,11 @@
       "description": " Monica Pass，Password Management, 2FA Generator",
       "html_url": "https://github.com/Monica-Pass/Monica",
       "language": "Kotlin",
-      "stargazers_count": 1433,
-      "forks_count": 79,
+      "stargazers_count": 1443,
+      "forks_count": 80,
       "open_issues_count": 20,
-      "updated_at": "2026-12-12T18:09:29Z",
-      "pushed_at": "2026-12-12T18:57:25Z",
+      "updated_at": "2026-12-13T07:16:41Z",
+      "pushed_at": "2026-12-13T06:59:31Z",
       "license": "GPL-3.0",
       "topics": [
         "android",
@@ -37,6 +37,20 @@
       ]
     },
     {
+      "name": "Monica-for-Extension",
+      "full_name": "Monica-Pass/Monica-for-Extension",
+      "description": "Monica for Extension",
+      "html_url": "https://github.com/Monica-Pass/Monica-for-Extension",
+      "language": "TypeScript",
+      "stargazers_count": 34,
+      "forks_count": 4,
+      "open_issues_count": 2,
+      "updated_at": "2026-12-12T21:41:56Z",
+      "pushed_at": "2026-12-13T07:11:35Z",
+      "license": "GPL-3.0",
+      "topics": []
+    },
+    {
       "name": "Monica-by-Avalonia",
       "full_name": "Monica-Pass/Monica-by-Avalonia",
       "description": null,
@@ -51,20 +65,6 @@
       "topics": []
     },
     {
-      "name": "Monica-for-Extension",
-      "full_name": "Monica-Pass/Monica-for-Extension",
-      "description": "Monica for Extension",
-      "html_url": "https://github.com/Monica-Pass/Monica-for-Extension",
-      "language": "TypeScript",
-      "stargazers_count": 33,
-      "forks_count": 4,
-      "open_issues_count": 2,
-      "updated_at": "2026-12-12T11:34:27Z",
-      "pushed_at": "2026-12-11T15:14:52Z",
-      "license": "GPL-3.0",
-      "topics": []
-    },
-    {
       "name": "Monica-Fdroid",
       "full_name": "Monica-Pass/Monica-Fdroid",
       "description": null,
@@ -74,22 +74,8 @@
       "forks_count": 0,
       "open_issues_count": 2,
       "updated_at": "2026-12-12T02:28:46Z",
-      "pushed_at": "2026-12-12T12:13:03Z",
+      "pushed_at": "2026-12-13T06:34:49Z",
       "license": "NOASSERTION",
-      "topics": []
-    },
-    {
-      "name": "Monica-for-iOS",
-      "full_name": "Monica-Pass/Monica-for-iOS",
-      "description": "Monica iOS 客户端",
-      "html_url": "https://github.com/Monica-Pass/Monica-for-iOS",
-      "language": "Swift",
-      "stargazers_count": 10,
-      "forks_count": 0,
-      "open_issues_count": 0,
-      "updated_at": "2026-12-07T00:29:51Z",
-      "pushed_at": "2026-11-22T06:47:30Z",
-      "license": "GPL-3.0",
       "topics": []
     },
     {
@@ -105,7 +91,21 @@
       "pushed_at": "2026-10-06T09:23:33Z",
       "license": "MIT",
       "topics": []
+    },
+    {
+      "name": "MonicaDocs",
+      "full_name": "Monica-Pass/MonicaDocs",
+      "description": "Monica DocsWebsite Repoistory",
+      "html_url": "https://github.com/Monica-Pass/MonicaDocs",
+      "language": "HTML",
+      "stargazers_count": 1,
+      "forks_count": 1,
+      "open_issues_count": 0,
+      "updated_at": "2026-12-12T22:05:53Z",
+      "pushed_at": "2026-12-13T07:12:19Z",
+      "license": "GPL-3.0",
+      "topics": []
     }
   ],
-  "updated_at": "2026-12-12T18:59:30.672Z"
+  "updated_at": "2026-12-13T07:59:09.287Z"
 }
