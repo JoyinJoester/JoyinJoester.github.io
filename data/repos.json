@@ -7,7 +7,7 @@
     "html_url": "https://github.com/Monica-Pass",
     "public_repos": 11,
     "followers": 29,
-    "total_stars": 1584
+    "total_stars": 1561
   },
   "repos": [
     {
@@ -16,11 +16,11 @@
       "description": " Monica Pass，Password Management, 2FA Generator",
       "html_url": "https://github.com/Monica-Pass/Monica",
       "language": "Kotlin",
-      "stargazers_count": 1484,
-      "forks_count": 81,
+      "stargazers_count": 1486,
+      "forks_count": 82,
       "open_issues_count": 21,
-      "updated_at": "2026-12-16T03:27:28Z",
-      "pushed_at": "2026-12-15T23:50:56Z",
+      "updated_at": "2026-12-16T09:46:44Z",
+      "pushed_at": "2026-12-16T15:36:50Z",
       "license": "GPL-3.0",
       "topics": [
         "android",
@@ -42,11 +42,11 @@
       "description": null,
       "html_url": "https://github.com/Monica-Pass/Monica-by-Avalonia",
       "language": "C#",
-      "stargazers_count": 35,
+      "stargazers_count": 36,
       "forks_count": 6,
-      "open_issues_count": 15,
-      "updated_at": "2026-12-14T09:37:15Z",
-      "pushed_at": "2026-12-15T01:04:41Z",
+      "open_issues_count": 1,
+      "updated_at": "2026-12-16T09:46:25Z",
+      "pushed_at": "2026-12-16T13:44:52Z",
       "license": "GPL-3.0",
       "topics": []
     },
@@ -58,24 +58,10 @@
       "language": "TypeScript",
       "stargazers_count": 34,
       "forks_count": 4,
-      "open_issues_count": 3,
-      "updated_at": "2026-12-12T21:41:56Z",
-      "pushed_at": "2026-12-16T02:49:26Z",
-      "license": "GPL-3.0",
-      "topics": []
-    },
-    {
-      "name": "Monica-Fdroid",
-      "full_name": "Monica-Pass/Monica-Fdroid",
-      "description": null,
-      "html_url": "https://github.com/Monica-Pass/Monica-Fdroid",
-      "language": "Kotlin",
-      "stargazers_count": 26,
-      "forks_count": 0,
       "open_issues_count": 2,
-      "updated_at": "2026-12-12T02:28:46Z",
-      "pushed_at": "2026-12-15T16:34:46Z",
-      "license": "NOASSERTION",
+      "updated_at": "2026-12-12T21:41:56Z",
+      "pushed_at": "2026-12-16T15:41:21Z",
+      "license": "GPL-3.0",
       "topics": []
     },
     {
@@ -102,10 +88,10 @@
       "forks_count": 1,
       "open_issues_count": 0,
       "updated_at": "2026-12-12T22:05:53Z",
-      "pushed_at": "2026-12-16T02:50:26Z",
+      "pushed_at": "2026-12-16T15:42:16Z",
       "license": "GPL-3.0",
       "topics": []
     }
   ],
-  "updated_at": "2026-12-16T05:15:38.615Z"
+  "updated_at": "2026-12-16T16:07:03.506Z"
 }
