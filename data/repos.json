@@ -7,7 +7,7 @@
     "html_url": "https://github.com/Monica-Pass",
     "public_repos": 11,
     "followers": 30,
-    "total_stars": 1585
+    "total_stars": 1591
   },
   "repos": [
     {
@@ -16,10 +16,10 @@
       "description": " Monica Pass，Password Management, 2FA Generator",
       "html_url": "https://github.com/Monica-Pass/Monica",
       "language": "Kotlin",
-      "stargazers_count": 1508,
+      "stargazers_count": 1515,
       "forks_count": 82,
-      "open_issues_count": 22,
-      "updated_at": "2026-12-18T00:42:56Z",
+      "open_issues_count": 23,
+      "updated_at": "2026-12-18T05:57:21Z",
       "pushed_at": "2026-12-17T20:21:19Z",
       "license": "GPL-3.0",
       "topics": [
@@ -42,10 +42,10 @@
       "description": null,
       "html_url": "https://github.com/Monica-Pass/Monica-by-Avalonia",
       "language": "C#",
-      "stargazers_count": 38,
+      "stargazers_count": 37,
       "forks_count": 6,
       "open_issues_count": 1,
-      "updated_at": "2026-12-17T10:28:09Z",
+      "updated_at": "2026-12-18T04:05:03Z",
       "pushed_at": "2026-12-17T03:45:05Z",
       "license": "GPL-3.0",
       "topics": []
@@ -93,5 +93,5 @@
       "topics": []
     }
   ],
-  "updated_at": "2026-12-18T00:47:59.079Z"
+  "updated_at": "2026-12-18T06:40:41.896Z"
 }
