@@ -7,7 +7,7 @@
     "html_url": "https://github.com/Monica-Pass",
     "public_repos": 11,
     "followers": 31,
-    "total_stars": 1640
+    "total_stars": 1641
   },
   "repos": [
     {
@@ -16,11 +16,11 @@
       "description": " Monica Pass，Password Management, 2FA Generator",
       "html_url": "https://github.com/Monica-Pass/Monica",
       "language": "Kotlin",
-      "stargazers_count": 1553,
-      "forks_count": 83,
+      "stargazers_count": 1554,
+      "forks_count": 82,
       "open_issues_count": 24,
-      "updated_at": "2026-12-23T16:29:32Z",
-      "pushed_at": "2026-12-23T15:10:22Z",
+      "updated_at": "2026-12-23T19:09:58Z",
+      "pushed_at": "2026-12-23T17:38:38Z",
       "license": "GPL-3.0",
       "topics": [
         "android",
@@ -93,5 +93,5 @@
       "topics": []
     }
   ],
-  "updated_at": "2026-12-23T16:41:23.812Z"
+  "updated_at": "2026-12-23T21:37:28.725Z"
 }
