@@ -7,7 +7,7 @@
     "html_url": "https://github.com/Monica-Pass",
     "public_repos": 11,
     "followers": 31,
-    "total_stars": 1649
+    "total_stars": 1650
   },
   "repos": [
     {
@@ -56,11 +56,11 @@
       "description": "Monica for Extension",
       "html_url": "https://github.com/Monica-Pass/Monica-for-Extension",
       "language": "TypeScript",
-      "stargazers_count": 36,
+      "stargazers_count": 37,
       "forks_count": 7,
       "open_issues_count": 2,
-      "updated_at": "2026-12-23T11:43:14Z",
-      "pushed_at": "2026-12-23T04:14:52Z",
+      "updated_at": "2026-12-24T21:50:22Z",
+      "pushed_at": "2026-12-25T01:46:53Z",
       "license": "GPL-3.0",
       "topics": []
     },
@@ -93,5 +93,5 @@
       "topics": []
     }
   ],
-  "updated_at": "2026-12-24T21:37:28.283Z"
+  "updated_at": "2026-12-25T01:54:18.808Z"
 }
