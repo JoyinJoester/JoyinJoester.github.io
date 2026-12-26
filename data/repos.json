@@ -7,7 +7,7 @@
     "html_url": "https://github.com/Monica-Pass",
     "public_repos": 11,
     "followers": 31,
-    "total_stars": 1673
+    "total_stars": 1702
   },
   "repos": [
     {
@@ -16,11 +16,11 @@
       "description": " Monica Pass，Password Management, 2FA Generator",
       "html_url": "https://github.com/Monica-Pass/Monica",
       "language": "Kotlin",
-      "stargazers_count": 1582,
+      "stargazers_count": 1584,
       "forks_count": 85,
-      "open_issues_count": 26,
-      "updated_at": "2026-12-26T06:37:58Z",
-      "pushed_at": "2026-12-26T07:55:03Z",
+      "open_issues_count": 27,
+      "updated_at": "2026-12-26T14:30:52Z",
+      "pushed_at": "2026-12-26T15:19:59Z",
       "license": "GPL-3.0",
       "topics": [
         "android",
@@ -44,9 +44,9 @@
       "language": "C#",
       "stargazers_count": 41,
       "forks_count": 6,
-      "open_issues_count": 2,
+      "open_issues_count": 0,
       "updated_at": "2026-12-26T08:15:45Z",
-      "pushed_at": "2026-12-26T05:43:31Z",
+      "pushed_at": "2026-12-26T08:54:52Z",
       "license": "GPL-3.0",
       "topics": []
     },
@@ -60,8 +60,22 @@
       "forks_count": 8,
       "open_issues_count": 5,
       "updated_at": "2026-12-25T13:40:04Z",
-      "pushed_at": "2026-12-25T16:10:44Z",
+      "pushed_at": "2026-12-26T14:08:07Z",
       "license": "GPL-3.0",
+      "topics": []
+    },
+    {
+      "name": "Monica-Fdroid",
+      "full_name": "Monica-Pass/Monica-Fdroid",
+      "description": null,
+      "html_url": "https://github.com/Monica-Pass/Monica-Fdroid",
+      "language": "Kotlin",
+      "stargazers_count": 27,
+      "forks_count": 0,
+      "open_issues_count": 2,
+      "updated_at": "2026-12-26T13:12:22Z",
+      "pushed_at": "2026-12-26T15:02:45Z",
+      "license": "NOASSERTION",
       "topics": []
     },
     {
@@ -93,5 +107,5 @@
       "topics": []
     }
   ],
-  "updated_at": "2026-12-26T08:44:19.472Z"
+  "updated_at": "2026-12-26T15:21:00.252Z"
 }
