@@ -7,7 +7,7 @@
     "html_url": "https://github.com/Monica-Pass",
     "public_repos": 11,
     "followers": 31,
-    "total_stars": 1666
+    "total_stars": 1673
   },
   "repos": [
     {
@@ -16,11 +16,11 @@
       "description": " Monica Pass，Password Management, 2FA Generator",
       "html_url": "https://github.com/Monica-Pass/Monica",
       "language": "Kotlin",
-      "stargazers_count": 1576,
+      "stargazers_count": 1582,
       "forks_count": 85,
-      "open_issues_count": 24,
-      "updated_at": "2026-12-25T23:47:13Z",
-      "pushed_at": "2026-12-26T01:33:33Z",
+      "open_issues_count": 26,
+      "updated_at": "2026-12-26T06:37:58Z",
+      "pushed_at": "2026-12-26T07:55:03Z",
       "license": "GPL-3.0",
       "topics": [
         "android",
@@ -42,11 +42,11 @@
       "description": null,
       "html_url": "https://github.com/Monica-Pass/Monica-by-Avalonia",
       "language": "C#",
-      "stargazers_count": 40,
+      "stargazers_count": 41,
       "forks_count": 6,
-      "open_issues_count": 0,
-      "updated_at": "2026-12-25T23:01:11Z",
-      "pushed_at": "2026-12-21T19:15:26Z",
+      "open_issues_count": 2,
+      "updated_at": "2026-12-26T08:15:45Z",
+      "pushed_at": "2026-12-26T05:43:31Z",
       "license": "GPL-3.0",
       "topics": []
     },
@@ -58,7 +58,7 @@
       "language": "TypeScript",
       "stargazers_count": 38,
       "forks_count": 8,
-      "open_issues_count": 3,
+      "open_issues_count": 5,
       "updated_at": "2026-12-25T13:40:04Z",
       "pushed_at": "2026-12-25T16:10:44Z",
       "license": "GPL-3.0",
@@ -85,13 +85,13 @@
       "html_url": "https://github.com/Monica-Pass/MonicaDocs",
       "language": "Vue",
       "stargazers_count": 1,
-      "forks_count": 1,
-      "open_issues_count": 0,
+      "forks_count": 2,
+      "open_issues_count": 1,
       "updated_at": "2026-12-19T09:01:21Z",
       "pushed_at": "2026-12-25T09:08:27Z",
       "license": "GPL-3.0",
       "topics": []
     }
   ],
-  "updated_at": "2026-12-26T01:49:37.719Z"
+  "updated_at": "2026-12-26T08:44:19.472Z"
 }
