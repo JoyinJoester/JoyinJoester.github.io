@@ -7,7 +7,7 @@
     "html_url": "https://github.com/Monica-Pass",
     "public_repos": 11,
     "followers": 31,
-    "total_stars": 1708
+    "total_stars": 1712
   },
   "repos": [
     {
@@ -16,11 +16,11 @@
       "description": " Monica Pass，Password Management, 2FA Generator",
       "html_url": "https://github.com/Monica-Pass/Monica",
       "language": "Kotlin",
-      "stargazers_count": 1589,
+      "stargazers_count": 1592,
       "forks_count": 84,
       "open_issues_count": 25,
-      "updated_at": "2026-12-27T08:47:16Z",
-      "pushed_at": "2026-12-27T08:34:59Z",
+      "updated_at": "2026-12-27T16:09:44Z",
+      "pushed_at": "2026-12-27T13:08:09Z",
       "license": "GPL-3.0",
       "topics": [
         "android",
@@ -42,10 +42,10 @@
       "description": null,
       "html_url": "https://github.com/Monica-Pass/Monica-by-Avalonia",
       "language": "C#",
-      "stargazers_count": 42,
+      "stargazers_count": 43,
       "forks_count": 6,
       "open_issues_count": 0,
-      "updated_at": "2026-12-26T18:15:15Z",
+      "updated_at": "2026-12-27T12:51:49Z",
       "pushed_at": "2026-12-26T08:54:52Z",
       "license": "GPL-3.0",
       "topics": []
@@ -74,7 +74,7 @@
       "forks_count": 0,
       "open_issues_count": 2,
       "updated_at": "2026-12-26T13:12:22Z",
-      "pushed_at": "2026-12-27T08:25:32Z",
+      "pushed_at": "2026-12-27T13:08:09Z",
       "license": "NOASSERTION",
       "topics": []
     },
@@ -100,12 +100,12 @@
       "language": "Vue",
       "stargazers_count": 1,
       "forks_count": 2,
-      "open_issues_count": 1,
+      "open_issues_count": 0,
       "updated_at": "2026-12-19T09:01:21Z",
-      "pushed_at": "2026-12-25T09:08:27Z",
+      "pushed_at": "2026-12-27T10:20:29Z",
       "license": "GPL-3.0",
       "topics": []
     }
   ],
-  "updated_at": "2026-12-27T09:29:45.655Z"
+  "updated_at": "2026-12-27T16:39:51.139Z"
 }
