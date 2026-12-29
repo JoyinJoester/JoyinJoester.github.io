@@ -393,6 +393,7 @@ input[type='checkbox'] {
   </head>
   <body>
     <main id="screen">
+      <audio id="music" src="battle.ogg" loop preload="none"></audio>
       <canvas id="playfield" hidden aria-label="Fable番茄总部游戏画面"></canvas>
       <div id="home">
         <canvas id="inferno" width="768" height="432" aria-hidden="true"></canvas>
@@ -438,6 +439,7 @@ input[type='checkbox'] {
           <div id="description"></div>
           <div id="settings" hidden>
             <label>音效音量<input id="volume" type="range" min="0" max="100" /><output></output></label>
+            <label>音乐音量<input id="musicVolume" type="range" min="0" max="100" /><output></output></label>
             <label
               >转向灵敏度<input id="sensitivity" type="range" min="1" max="10" /><output></output
             ></label>
@@ -1369,7 +1371,7 @@ const shotgunCycle = [
   { at: 0.99, frame: 'a' },
 ];
 const reloadDuration = 1.05;
-const options = { volume: 65, sensitivity: 5, sightOpacity: 55, shake: true, mute: false };
+const options = { volume: 65, musicVolume: 20, sensitivity: 5, sightOpacity: 55, shake: true, mute: false };
 const weapons = [
   { name: '手枪', icon: 'pista0', cost: 0, delay: 0.23, sound: 'pistol' },
   { name: '超级霰弹枪', icon: 'sgn2a0', ammo: 'shells', cost: 2, delay: 0.27, sound: 'boom', stock: 32 },
@@ -3058,6 +3060,7 @@ loadScenes()
     console.error(error);
   });
 
+const music = $('#music');
 let audioContext, masterGain;
 const clips = {};
 // Balance the original samples before applying the player's volume setting.
@@ -3091,6 +3094,8 @@ const effects = {
 };
 function updateGain() {
   if (masterGain) masterGain.gain.value = options.mute ? 0 : options.volume / 100;
+  music.volume = options.musicVolume / 100;
+  music.muted = options.mute || !options.musicVolume;
 }
 function enableAudio() {
   if (!window.AudioContext) return;
@@ -3129,14 +3134,14 @@ function storeOptions() {
 }
 function updateVolumeIcon() {
   updateGain();
-  const muted = options.mute || !options.volume;
+  const muted = options.mute || (!options.volume && !options.musicVolume);
   $('#waves').setAttribute('d', muted ? 'M16 9l6 6m0-6-6 6' : 'M15 8q4 4 0 8m3-11q7 7 0 14');
   $('#audio').title = muted ? '开启声音 (M)' : '静音 (M)';
   $('#audio').setAttribute('aria-label', $('#audio').title);
 }
 function mute() {
   enableAudio();
-  if (!options.volume) {
+  if (!options.volume && !options.musicVolume) {
     options.volume = 65;
     options.mute = false;
     $('#volume').sync();
@@ -3158,7 +3163,7 @@ for (const el of document.querySelectorAll('#settings input')) {
   };
   el.oninput = () => {
     options[el.id] = output ? Number(el.value) : el.checked;
-    if (el.id === 'volume') options.mute = false;
+    if (el.id === 'volume' || el.id === 'musicVolume') options.mute = false;
     sync();
     updateVolumeIcon();
     storeOptions();
@@ -3201,6 +3206,7 @@ function screen(state) {
   clearInput();
   mode = state;
   document.documentElement.classList.toggle('playing', mode === 'play');
+  if (mode !== 'play') music.pause();
   overlay.hidden = ['home', 'play'].includes(mode);
   const fromMenu = (mode === 'help' || mode === 'settings') && backTo === 'home';
   home.hidden = mode !== 'home' && !fromMenu;
@@ -3233,7 +3239,13 @@ function lock() {
 }
 function play(fresh) {
   screen('play');
-  if (fresh) resetRun();
+  if (fresh) {
+    resetRun();
+    music.currentTime = 0;
+  }
+  music.play().catch((error) => {
+    if (error.name !== 'AbortError' && mode === 'play') announce('背景音乐播放失败');
+  });
   lastTime = performance.now();
   render();
   lock();
@@ -3254,6 +3266,7 @@ function toggleMap() {
   if (mode !== 'play') return;
   clearInput();
   mode = 'map';
+  music.pause();
   $('#mobile').hidden = true;
   render();
 }
