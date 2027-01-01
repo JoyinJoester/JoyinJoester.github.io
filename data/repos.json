@@ -7,7 +7,7 @@
     "html_url": "https://github.com/Monica-Pass",
     "public_repos": 11,
     "followers": 32,
-    "total_stars": 1738
+    "total_stars": 1742
   },
   "repos": [
     {
@@ -16,11 +16,11 @@
       "description": " Monica Pass，Password Management, 2FA Generator",
       "html_url": "https://github.com/Monica-Pass/Monica",
       "language": "Kotlin",
-      "stargazers_count": 1618,
+      "stargazers_count": 1621,
       "forks_count": 85,
-      "open_issues_count": 28,
-      "updated_at": "2027-01-01T07:59:11Z",
-      "pushed_at": "2027-01-01T09:33:55Z",
+      "open_issues_count": 29,
+      "updated_at": "2027-01-01T14:03:38Z",
+      "pushed_at": "2027-01-01T16:25:45Z",
       "license": "GPL-3.0",
       "topics": [
         "android",
@@ -56,11 +56,11 @@
       "description": "Monica for Extension",
       "html_url": "https://github.com/Monica-Pass/Monica-for-Extension",
       "language": "TypeScript",
-      "stargazers_count": 37,
+      "stargazers_count": 38,
       "forks_count": 9,
       "open_issues_count": 0,
-      "updated_at": "2026-12-28T08:25:26Z",
-      "pushed_at": "2027-01-01T09:43:38Z",
+      "updated_at": "2027-01-01T16:08:39Z",
+      "pushed_at": "2027-01-01T16:14:37Z",
       "license": "GPL-3.0",
       "topics": []
     },
@@ -74,7 +74,7 @@
       "forks_count": 0,
       "open_issues_count": 2,
       "updated_at": "2026-12-29T01:17:43Z",
-      "pushed_at": "2027-01-01T09:43:00Z",
+      "pushed_at": "2027-01-01T16:25:53Z",
       "license": "NOASSERTION",
       "topics": []
     },
@@ -102,10 +102,10 @@
       "forks_count": 2,
       "open_issues_count": 0,
       "updated_at": "2026-12-19T09:01:21Z",
-      "pushed_at": "2026-12-31T09:33:05Z",
+      "pushed_at": "2027-01-01T09:53:56Z",
       "license": "GPL-3.0",
       "topics": []
     }
   ],
-  "updated_at": "2027-01-01T09:52:31.646Z"
+  "updated_at": "2027-01-01T18:16:32.027Z"
 }
